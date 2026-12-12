@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disastermesh"
+version = "0.1.0"
+description = "LangChain-powered multi-agent emergency coordination system"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-classic>=1.0,<2.0",
+    "langchain-groq>=1.0",
+    "langchain-google-genai>=4.0",
+    "langchain-ollama>=1.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+disastermesh = "disastermesh.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["disastermesh*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,28 @@
+# secrets - NEVER upload
+.env
+.env.*
+!.env.example
+
+# database (accounts, password hashes, incidents)
+*.db
+*.sqlite
+*.sqlite3
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# node / frontend build
+node_modules/
+frontend/dist/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
